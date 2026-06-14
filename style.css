@@ -1,0 +1,139 @@
+body{
+	font-family:
+		Cambria,
+		Tahoma,
+		serif,
+		"Comic Sans MS";
+	padding-top: 70px; 
+}
+div{
+	box-shadow:0 8px 20px rgba(0, 0, 0, 0.2);
+	border-radius: 18px;
+}
+.navbar{
+	width: 100%;
+	background: black;
+	padding: 10px;
+	display: flex;
+	position: fixed;
+	top: 0px;
+	left: 0px;
+	align-items: center;
+	gap: 10px;
+	z-index: 1000;
+}
+.home_icon{
+	padding: 5px;
+	margin-right: 20px;
+	
+}
+.nav_item{
+	height: auto;
+	margin: 0 5px;
+	text-align: center;
+	text-decoration: none;
+	border: 1px solid white;
+	padding: 5px;
+	color: white;
+	transition: 0.3s;
+}
+.nav_item:hover{
+	text-decoration: underline;
+	background-color: white;
+	color: black;
+}
+
+h1{
+	text-align: center;
+	font-size: 60px;
+}
+
+.title{
+	text-align: center;
+	width:100%;
+	height:max-content;
+	padding: 5px;
+	margin-left: 0px;
+
+}
+
+#IG{
+	font-size: medium;
+	margin-top: 2px;
+}
+
+/* this stuff is to crop the image*/
+.Banner{
+	width:auto;
+	height:400px;
+	overflow: hidden;
+}
+
+.Banner img{
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	object-position: center;
+}
+
+.ctitle{
+	font-weight:bold;
+	font-size:20px;
+}
+
+.text{
+	font-size:15px;
+	
+}
+
+.def{
+	padding:3px;
+	margin:5px;
+}
+
+.note{
+	padding:3px;
+	margin:5px;
+}
+
+.note2{
+	padding:3px;
+	margin:5px;
+}
+
+.highlight{
+	background-color:yellow;
+}
+
+  table {
+    width: 70%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  }
+
+  th {
+    padding: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  td {
+    padding: 12px;
+    border: 1px solid #ddd;
+  }
+
+
+  td:hover {
+    background-color: #f1f1f1;
+    transition: 0.3s;
+  }
+
+  .image{
+		width: 100%;
+		height: fit-content;
+		text-align: center;
+  }

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <base target="_self">
+        <title>Refraction of light</title>
+        <link rel="stylesheet" href="style.css">
+        <style>
+            body {
+                background-color: #6DADE1;
+                color: #EEE2DF;
+            }
+        
+            .title {
+                background-color: #EEE2DF;
+                color: #5B61B2 ;
+            }
+        
+            .def {
+                background-color: #DEC1DB;
+                color: #5B61B2;
+            }
+        
+            .note {
+                background-color: #CAA9F3;
+                color: #352481;
+                text-align: center;
+                padding: 20px;
+            }
+        
+            .note2 {
+                background-color: #5B61B2;
+                color: #DEC1DB;
+                text-align: center;
+            }
+
+            .image {
+                 flex: 1 1 400px;
+                max-width: fit-content;
+                padding: 25px 40px;
+                 border-radius: 18px;
+                 box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+                 background-color: #352481;
+                 color:#EEE2DF;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="navbar">
+            <a href="index.html" class="home_icon" target="_blank"><img src="images\home.png" width="40px" height="40px"></a>
+            <a href="reflection.html" class="nav_item">Reflection</a>
+            <a href="refraction.html" class="nav_item">Refraction</a>
+            <a href="dispersion.html" class="nav_item">Dispersion</a>
+            <a href="add.html" class="nav_item">Additional resources</a>
+            <a href="mailto:r.bhavi327@gmail.com" class="nav_item">Contact Support</a>
+        </div>
+        <div class="title">
+            <h1>Refraction of light</h1>
+        </div>
+        <div class="def">
+            <ol>
+                <li><p class="ctitle">Refraction</p></li>
+                <p class="text">The change in direction of light due to a change in speed when it passes from one transparent medium to another</p>
+                <li><p class='ctitle'>Angle of refraction <i>(r)</i></p></li>
+                <p class="text">The angle between the <span class='highlight'>refracted ray</span> and the <span class='highlight'>normal</span>.</p>
+            </ol>
+        </div>
+        <div class="note" style="text-align: center; display: flex; justify-content: center; gap: 50px;">
+            <div class="image" style="width: fit-content;">
+                <p class='ctitle'>When light slows down, it bends towards the normal</p>
+                <p class="ctitle"><i>r</i> < <i>i</i> </p>
+                <img src="images/towardnormal.png">
+            </div>
+            <div class="image" style="width:fit-content;">
+                <p class="ctitle">When light speeds up, it bends away from the normal</p>
+                <p class="ctitle"><i>r</i> > <i>i</i></p>
+                <img src="images/awaynormal.png" style='width:650px;'>
+            </div>
+        </div>
+        <div class="note2">
+            <p class="ctitle">Speed of light = 3.0x10<sup>8</sup> m/s</p>
+        </div>
+        <div class="note">
+            <p class="ctitle">Refractive index:</p>
+            <p class="ctitle">n = sin i / sin r </p>
+            <p class="ctitle">Critical angle:</p>
+            <p class="ctitle">i = 90</p>
+            <p class="ctitle">n = 1 / sin c</p>
+        </div> 
+        <div class="def">
+            <ol>
+            <li><p class="ctitle">Internal reflection</p></li>
+            <p class="text">Internal reflection occurs when light travelling in a denser medium reaches a boundary and some of it is reflected back
+            into the medium.</p>
+            <li><p class='ctitle'>Total internal reflection (TIR)</p></li>
+            <p class="text">Total internal reflection occurs when all the light is reflected back into the denser medium.</p>
+            <p class="text"><span class='highlight'>The angle of incidence must be greater than the critical angle.</span></p>
+            </ol>
+        </div>
+    </body>
+</html>
